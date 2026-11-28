@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@tsconfig/bun": "1.0.12",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.4.5",
     "@willbooster/oxlint-config": "1.4.9",
     "@willbooster/prettier-config": "10.4.0",
     "@willbooster/wb": "23.5.1",
