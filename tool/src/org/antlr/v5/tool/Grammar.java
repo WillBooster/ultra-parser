@@ -310,8 +310,12 @@ public class Grammar implements AttributeResolver {
     }
 
     /** For testing; builds trees, does sem anal */
-    public Grammar(String fileName, String grammarText, Grammar tokenVocabSource, ANTLRToolListener listener)
-        throws RecognitionException {
+    public Grammar(
+        String fileName,
+        String grammarText,
+        Grammar tokenVocabSource,
+        ANTLRToolListener listener
+    ) throws RecognitionException {
         this.text = grammarText;
         this.fileName = fileName;
         this.tool = new Tool();

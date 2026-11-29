@@ -238,8 +238,12 @@ public class TestActionTranslation {
         Grammar g = new Grammar(gS);
     }
 
-    private static void testActions(String templates, String actionName, String action, String expected)
-        throws org.antlr.runtime.RecognitionException {
+    private static void testActions(
+        String templates,
+        String actionName,
+        String action,
+        String expected
+    ) throws org.antlr.runtime.RecognitionException {
         int lp = templates.indexOf('(');
         String name = templates.substring(0, lp);
         STGroup group = new STGroupString(templates);
