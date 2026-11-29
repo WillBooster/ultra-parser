@@ -37,8 +37,12 @@ public class FileUtils {
         replaceInFile(sourcePath, sourcePath, target, replacement);
     }
 
-    public static void replaceInFile(Path sourcePath, Path destPath, String target, String replacement)
-        throws IOException {
+    public static void replaceInFile(
+        Path sourcePath,
+        Path destPath,
+        String target,
+        String replacement
+    ) throws IOException {
         String content = new String(Files.readAllBytes(sourcePath), StandardCharsets.UTF_8);
         String newContent = content.replace(target, replacement);
         try (PrintWriter out = new PrintWriter(destPath.toString())) {

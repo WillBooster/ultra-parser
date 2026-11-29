@@ -43,7 +43,8 @@ public class Processor {
     }
 
     public static ProcessorResult run(String[] arguments, String workingDirectory)
-        throws InterruptedException, IOException {
+        throws InterruptedException, IOException
+    {
         return new Processor(arguments, workingDirectory, new HashMap<>(), true).start();
     }
 

@@ -40,9 +40,9 @@
     "@tsconfig/bun": "1.0.12",
     "@types/bun": "1.4.5",
     "@willbooster/oxlint-config": "1.4.9",
-    "@willbooster/wb": "24.3.0",
+    "@willbooster/wb": "24.3.1",
     "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2007"
+    "oxlint-tsgolint": "7.0.2008"
   },
   "engines": {
     "node": ">=20.16.0"
