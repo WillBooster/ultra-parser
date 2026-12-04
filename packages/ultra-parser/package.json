@@ -42,7 +42,7 @@
     "@willbooster/oxlint-config": "1.4.9",
     "@willbooster/wb": "24.3.3",
     "oxlint": "1.95.0",
-    "oxlint-tsgolint": "7.0.2008"
+    "oxlint-tsgolint": "7.0.2009"
   },
   "engines": {
     "node": ">=20.16.0"
