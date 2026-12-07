@@ -41,7 +41,7 @@
     "@types/bun": "1.4.5",
     "@willbooster/oxlint-config": "1.4.9",
     "@willbooster/wb": "24.3.6",
-    "oxlint": "1.95.0",
+    "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009"
   },
   "engines": {
