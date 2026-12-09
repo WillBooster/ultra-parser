@@ -258,16 +258,15 @@ export abstract class Parser extends Recognizer {
     // Grammar code may call rule methods while parsing: such a parse reads the tokens the outer
     // parse loaded, whose memory the outer parse still uses (#loadTokens keeps it), and the outer
     // parse continues after it from where it was.
-    const outer = [
-      this.#contexts,
-      this.#previousContexts,
-      this.#createRoot,
-      this._ctx,
-      this.state,
-      startToken,
-      this.#precedenceStack,
-      this.#parseContexts,
-    ] as const;
+    const outer = {
+      contexts: this.#contexts,
+      previousContexts: this.#previousContexts,
+      createRoot: this.#createRoot,
+      context: this._ctx,
+      state: this.state,
+      precedenceStack: this.#precedenceStack,
+      parseContexts: this.#parseContexts,
+    };
     const tokens = this.#loadTokens();
     const parsing = this.#parsing;
     this.#contexts = [];
@@ -301,17 +300,14 @@ export abstract class Parser extends Recognizer {
       if (current) setPredictionMode(current.#mode);
       this.#parsing = parsing;
       if (parsing) {
-        [
-          this.#contexts,
-          this.#previousContexts,
-          this.#createRoot,
-          this._ctx,
-          this.state,
-          ,
-          this.#precedenceStack,
-          this.#parseContexts,
-        ] = outer;
-        this._input.seek(outer[5]);
+        this.#contexts = outer.contexts;
+        this.#previousContexts = outer.previousContexts;
+        this.#createRoot = outer.createRoot;
+        this._ctx = outer.context;
+        this.state = outer.state;
+        this.#precedenceStack = outer.precedenceStack;
+        this.#parseContexts = outer.parseContexts;
+        this._input.seek(startToken);
       } else {
         this.#contexts = [];
         this.#previousContexts = [];
