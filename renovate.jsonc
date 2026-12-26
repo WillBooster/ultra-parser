@@ -4,4 +4,12 @@
     "github>WillBooster/willbooster-configs:renovate.jsonc",
     "github>WillBooster/willbooster-configs:renovate-cargo-automerge.jsonc",
   ],
+  "packageRules": [
+    {
+      "description": "Use the Google Cloud mirror for public Maven Central metadata when Mend hits the shared request limit",
+      "matchManagers": ["maven"],
+      "matchDatasources": ["maven"],
+      "registryUrls": ["https://maven-central.storage-download.googleapis.com/maven2/"],
+    },
+  ],
 }
