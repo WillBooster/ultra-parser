@@ -26,10 +26,10 @@
   },
   "devDependencies": {
     "@tsconfig/bun": "1.0.11",
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "@willbooster/oxlint-config": "1.4.9",
-    "@willbooster/wb": "24.6.0",
-    "oxlint": "1.97.0",
-    "oxlint-tsgolint": "7.0.2009"
+    "@willbooster/wb": "25.2.0",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000"
   }
 }
